@@ -1,0 +1,27 @@
+[project]
+name = "windows-server-mcp"
+version = "1.0.0"
+description = "A local MCP server for read-only Windows observability."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Shubham Goel" }
+]
+dependencies = [
+    "fastmcp>=2.0.0",
+    "mcp[cli]>=1.0.0",
+    "psutil>=5.9.0",
+    "pywin32>=306; platform_system == 'Windows'",
+]
+
+[project.optional-dependencies]
+dev = []
+
+[tool.setuptools]
+py-modules = ["main"]
+packages = ["tools"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

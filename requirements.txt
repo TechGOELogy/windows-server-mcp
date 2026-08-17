@@ -1,0 +1,4 @@
+fastmcp>=2.0.0
+mcp[cli]>=1.0.0
+psutil>=5.9.0
+pywin32>=306; platform_system == "Windows"
